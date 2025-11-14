@@ -43,6 +43,10 @@
     </columns>
     <constraints>
         <constraint>
+            <name>pri_pkey</name>
+            <type>PRIMARY KEY (id)</type>
+        </constraint>
+        <constraint>
             <name>fk_testmodels_clientes1</name>
             <type>FOREIGN KEY (idselect1) REFERENCES clientes (codcliente) ON DELETE SET NULL ON UPDATE CASCADE</type>
         </constraint>

@@ -9,6 +9,30 @@ class TestModel extends ModelClass
 {
     use ModelTrait;
 
+    /** @var int */
+    public $id;
+
+    /** @var string */
+    public $name;
+
+    /** @var string */
+    public $idselect1;
+
+    /** @var string */
+    public $idselect2;
+
+    /** @var string */
+    public $idselect3;
+
+    /** @var string */
+    public $idautocomplete1;
+
+    /** @var string */
+    public $idautocomplete2;
+
+    /** @var string */
+    public $idautocomplete3;
+
     public static function primaryColumn(): string
     {
         return 'id';
@@ -17,37 +41,5 @@ class TestModel extends ModelClass
     public static function tableName(): string
     {
         return 'testmodels';
-    }
-
-    public function init()
-    {
-        $this->setColumn('id', 'integer', true);
-        $this->setColumn('name', 'string');
-
-        // Select widgets
-        $this->setColumn('idselect1', 'string');
-        $this->getColumn('idselect1')->type = 'select';
-        $this->getColumn('idselect1')->relation = 'clientes';
-
-        $this->setColumn('idselect2', 'string');
-        $this->getColumn('idselect2')->type = 'select';
-        $this->getColumn('idselect2')->relation = 'clientes';
-
-        $this->setColumn('idselect3', 'string');
-        $this->getColumn('idselect3')->type = 'select';
-        $this->getColumn('idselect3')->relation = 'clientes';
-
-        // Autocomplete widgets
-        $this->setColumn('idautocomplete1', 'string');
-        $this->getColumn('idautocomplete1')->type = 'autocomplete';
-        $this->getColumn('idautocomplete1')->relation = 'clientes';
-
-        $this->setColumn('idautocomplete2', 'string');
-        $this->getColumn('idautocomplete2')->type = 'autocomplete';
-        $this->getColumn('idautocomplete2')->relation = 'clientes';
-
-        $this->setColumn('idautocomplete3', 'string');
-        $this->getColumn('idautocomplete3')->type = 'autocomplete';
-        $this->getColumn('idautocomplete3')->relation = 'clientes';
     }
 }
