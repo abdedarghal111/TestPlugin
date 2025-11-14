@@ -11,12 +11,12 @@ use FacturaScripts\Core\Lib\ExtendedController\ListController;
  *
  * https://facturascripts.com/publicaciones/listcontroller-232
  */
-class ListListTestModel extends ListController
+class ListTestModel extends ListController
 {
     public function getPageData(): array
     {
         $data = parent::getPageData();
-        $data['menu'] = '';
+        $data['menu'] = 'admin';
         $data['title'] = 'ListTestModel';
         $data['icon'] = 'fa-solid fa-search';
         return $data;
@@ -27,9 +27,9 @@ class ListListTestModel extends ListController
         $this->createViewsListTestModel();
     }
 
-    protected function createViewsListTestModel(string $viewName = 'ListListTestModel'): void
+    protected function createViewsListTestModel(string $viewName = 'ListTestModel'): void
     {
-        $this->addView($viewName, 'ListTestModel', '');
+        $this->addView($viewName, 'TestModel', '');
         
         // Esto es un ejemplo ... debe de cambiarlo según los nombres de campos del modelo
         // $this->addOrderBy($viewName, ['id'], 'id', 2);

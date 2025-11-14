@@ -11,11 +11,11 @@ use FacturaScripts\Core\Lib\ExtendedController\EditController;
  *
  * https://facturascripts.com/publicaciones/editcontroller-642
  */
-class EditEditTestModel extends EditController
+class EditTestModel extends EditController
 {
     public function getModelClassName(): string
     {
-        return 'EditTestModel';
+        return 'TestModel';
     }
 
     public function getPageData(): array
