@@ -39,23 +39,5 @@
                 </widget>
             </column>
         </group>
-        <group name="logs" numcolumns="12">
-            <column name="creation-date" display="none" order="120">
-                <widget type="datetime" fieldname="creation_date" required="true"/>
-            </column>
-            <column name="last-nick" display="none" order="130">
-                <widget type="select" fieldname="last_nick">
-                    <values source="users" fieldcode="nick" fieldtitle="nick"/>
-                </widget>
-            </column>
-            <column name="last-update" display="none" order="140">
-                <widget type="datetime" fieldname="last_update"/>
-            </column>
-            <column name="nick" display="none" order="150">
-                <widget type="select" fieldname="nick">
-                    <values source="users" fieldcode="nick" fieldtitle="nick"/>
-                </widget>
-            </column>
-        </group>
     </columns>
 </view>
